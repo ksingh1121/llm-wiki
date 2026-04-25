@@ -1,4 +1,4 @@
-﻿# LLM Wiki — Index
+﻿# Yb171 Quantum Computing — Index
 
 A knowledge base for AMO physics research, focused on ytterbium-based quantum systems: optical clocks, tweezers, lattices, imaging, and control.
 
