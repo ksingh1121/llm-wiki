@@ -1,1 +1,7 @@
 raw/
+node_modules/
+public/
+.quartz-cache/
+_quartz_tmp/
+.obsidian/
+.claude/
