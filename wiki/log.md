@@ -76,3 +76,13 @@ Append-only record of all operations.
 - 0 citation errors
 - 0 factual contradictions
 - Noted missing concept pages (no dedicated wiki page): Förster resonance, light-assisted collisions, motional-preserving pulse — deferred to future ingestion
+
+---
+
+**2026-04-25 — Wiki cleanup**
+
+**Changes made:**
+- Deleted 15 DOI/journal-code redirect stub pages that were cluttering the site navigation
+- Removed: `2506-13632v2`, `2506-13724v1`, `2506-15633v1`, `physreva-105-052438`, `physrevlett-122-143002`, `physrevlett-128-033201`, `physrevx-12-021027`, `physrevx-12-021028`, `physrevx-13-041035`, `physrevx-15-011009`, `prxquantum-3-020326`, `prxquantum-4-030337`, `s41467-022-32094-6`, `s41534-024-00898-7`, `s41586-023-06438-1`
+- No content pages linked to any of these stubs — no broken links introduced
+- Wiki now contains 32 pages (15 concept pages, 15 paper summaries, index, log)
